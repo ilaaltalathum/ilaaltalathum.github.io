@@ -21,12 +21,16 @@
    "base": "https://ilaaltalathum.nekoweb.org/"
   },
   {
-   "name": "netlify",
-   "base": "https://stellular-nasturtium-38078d.netlify.app/"
-  },
-  {
    "name": "netlify2",
    "base": "https://ila-ittizan-mirror.netlify.app/"
+  },
+  {
+   "name": "netlify",
+   "base": "https://startling-souffle-5cebaf.netlify.app/"
+  },
+  {
+   "name": "surge",
+   "base": "https://ila-ittizan-mirror.surge.sh/"
   }
  ],
  "sites": {
