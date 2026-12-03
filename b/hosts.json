@@ -23,6 +23,10 @@
   {
    "name": "netlify",
    "base": "https://stellular-nasturtium-38078d.netlify.app/"
+  },
+  {
+   "name": "netlify2",
+   "base": "https://ila-ittizan-mirror.netlify.app/"
   }
  ],
  "sites": {
@@ -41,6 +45,10 @@
   "zad-al-musleh": {
    "title": "زاد المصلح",
    "apex": "https://oracleapex.com/ords/r/rehlet_alettezan/zad-al-musleh/home"
+  },
+  "zad-al-huda": {
+   "title": "زاد الهدي",
+   "apex": "https://oracleapex.com/ords/r/rehlet_alettezan/zad-al-huda/home"
   }
  }
 }
