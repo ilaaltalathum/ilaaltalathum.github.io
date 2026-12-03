@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>زاد المصلح</title>
+<style>body{margin:0;background:#0b2a2b;color:#eaf4ef;font-family:system-ui,Tahoma,Arial,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center}
+.b{max-width:420px;padding:24px}h1{color:#e8c872;font-size:26px}p{color:#a9c6bc}a{color:#e8c872;display:block;margin:8px 0}.sp{width:34px;height:34px;border:3px solid #ffffff33;border-top-color:#e8c872;border-radius:50%;margin:16px auto;animation:r 1s linear infinite}@keyframes r{to{transform:rotate(360deg)}}</style></head>
+<body><div class="b"><h1 id="t">زاد المصلح</h1><div class="sp"></div><p id="m">جاري اختيار أسرع نسخة شغالة...</p><div id="l"></div></div>
+<noscript><a href="https://oracleapex.com/ords/r/rehlet_alettezan/zad-al-taqwa/home">فتح الموقع</a></noscript>
+<script>
+(function(){
+var SITE="zad-al-musleh",TO=5000,APEX_BIAS=1500;
+var here=location.href.replace(/[^\/]*$/,"").replace(/[^\/]+\/$/,"");/* bundle base */
+function img(u){return new Promise(function(res){var t0=Date.now(),i=new Image(),d=0;function f(ok){if(d)return;d=1;clearTimeout(tm);res(ok?Date.now()-t0:-1)}var tm=setTimeout(function(){f(0)},TO);i.onload=function(){f(1)};i.onerror=function(){f(0)};i.src=u+"ping.svg?"+Math.random().toString(36).slice(2)})}
+function apexProbe(u){return new Promise(function(res){var t0=Date.now(),c=new AbortController(),tm=setTimeout(function(){c.abort()},TO);fetch(u,{mode:"no-cors",cache:"no-store",signal:c.signal}).then(function(){clearTimeout(tm);res(Date.now()-t0)}).catch(function(){clearTimeout(tm);res(-1)})})}
+function load(){return fetch(here+"hosts.json?"+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).catch(function(){return {hosts:[{name:"here",base:here}],sites:{}}})}
+function go(u){location.replace(u)}
+load().then(function(cfg){
+ var s=(cfg.sites||{})[SITE]||{},hosts=cfg.hosts||[];
+ var cand=[];
+ hosts.forEach(function(h){cand.push({name:h.name,url:h.base+"m/"+SITE+"/",probe:img(h.base)})});
+ if(s.apex)cand.push({name:"APEX",url:s.apex,apex:1,probe:apexProbe(s.apex)});
+ var remembered=null;try{remembered=sessionStorage.getItem("gw_"+SITE)}catch(e){}
+ Promise.all(cand.map(function(c){return c.probe.then(function(ms){c.ms=ms})})).then(function(){
+  var ok=cand.filter(function(c){return c.ms>=0});
+  ok.sort(function(a,b){return (a.ms+(a.apex?-APEX_BIAS:0))-(b.ms+(b.apex?-APEX_BIAS:0))});
+  var l=document.getElementById("l");
+  if(!ok.length){document.getElementById("m").textContent="مفيش نسخة ردّت دلوقتي. جرب الروابط دي:";cand.forEach(function(c){var a=document.createElement("a");a.href=c.url;a.textContent=c.name;l.appendChild(a)});return}
+  var best=ok[0];
+  try{if(remembered){var r=ok.filter(function(c){return c.name===remembered})[0];if(r)best=r}}catch(e){}
+  try{sessionStorage.setItem("gw_"+SITE,best.name)}catch(e){}
+  document.getElementById("m").textContent="تم اختيار: "+best.name+(ok.length>1?" (متاح "+ok.length+" نسخة)":"");
+  go(best.url)})});
+})();
+</script></body></html>
