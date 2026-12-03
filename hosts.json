@@ -17,10 +17,6 @@
    "base": "https://rehlat-mirror.statichost.page/"
   },
   {
-   "name": "nekoweb",
-   "base": "https://ilaaltalathum.nekoweb.org/"
-  },
-  {
    "name": "netlify2",
    "base": "https://ila-ittizan-mirror.netlify.app/"
   },
