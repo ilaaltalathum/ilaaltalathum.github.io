@@ -1,0 +1,58 @@
+{
+ "hosts": [
+  {
+   "name": "github",
+   "base": "https://ilaaltalathum.github.io/b/"
+  },
+  {
+   "name": "codeberg",
+   "base": "https://ilaaltalathum.codeberg.page/"
+  },
+  {
+   "name": "cloudflare",
+   "base": "https://ila-ittizan-backup.pages.dev/"
+  },
+  {
+   "name": "statichost",
+   "base": "https://rehlat-mirror.statichost.page/"
+  },
+  {
+   "name": "nekoweb",
+   "base": "https://ilaaltalathum.nekoweb.org/"
+  },
+  {
+   "name": "netlify2",
+   "base": "https://ila-ittizan-mirror.netlify.app/"
+  },
+  {
+   "name": "netlify",
+   "base": "https://startling-souffle-5cebaf.netlify.app/"
+  },
+  {
+   "name": "surge",
+   "base": "https://ila-ittizan-mirror.surge.sh/"
+  }
+ ],
+ "sites": {
+  "khulasat-al-ittizan": {
+   "title": "خلاصة الاتزان",
+   "apex": "https://oracleapex.com/ords/r/rehlet_alettezan/khulasat-al-ittizan/home"
+  },
+  "rehlet-alettezan": {
+   "title": "رحلة الاتزان",
+   "apex": "https://oracleapex.com/ords/r/rehlet_alettezan/rehlet-alettezan/home"
+  },
+  "zad-al-taqwa": {
+   "title": "زاد التقوى",
+   "apex": "https://oracleapex.com/ords/r/rehlet_alettezan/zad-al-taqwa/home"
+  },
+  "zad-al-musleh": {
+   "title": "زاد المصلح",
+   "apex": "https://oracleapex.com/ords/r/rehlet_alettezan/zad-al-musleh/home"
+  },
+  "zad-al-huda": {
+   "title": "زاد الهدي",
+   "apex": "https://oracleapex.com/ords/r/rehlet_alettezan/zad-al-huda/home"
+  }
+ }
+}
