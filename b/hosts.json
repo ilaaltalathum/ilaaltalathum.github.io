@@ -31,6 +31,18 @@
   {
    "name": "surge",
    "base": "https://ila-ittizan-mirror.surge.sh/"
+  },
+  {
+   "name": "appwrite",
+   "base": "https://rehlat-mirror.appwrite.network/"
+  },
+  {
+   "name": "render",
+   "base": "https://rehlat-mirror.onrender.com/"
+  },
+  {
+   "name": "netlify3",
+   "base": "https://rehlat-mirror.netlify.app/"
   }
  ],
  "sites": {
