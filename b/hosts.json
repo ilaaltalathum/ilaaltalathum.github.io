@@ -7,6 +7,22 @@
   {
    "name": "codeberg",
    "base": "https://ilaaltalathum.codeberg.page/"
+  },
+  {
+   "name": "cloudflare",
+   "base": "https://ila-ittizan-backup.pages.dev/"
+  },
+  {
+   "name": "statichost",
+   "base": "https://rehlat-mirror.statichost.page/"
+  },
+  {
+   "name": "nekoweb",
+   "base": "https://ilaaltalathum.nekoweb.org/"
+  },
+  {
+   "name": "netlify",
+   "base": "https://stellular-nasturtium-38078d.netlify.app/"
   }
  ],
  "sites": {
