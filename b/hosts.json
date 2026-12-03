@@ -3,6 +3,10 @@
   {
    "name": "github",
    "base": "https://ilaaltalathum.github.io/b/"
+  },
+  {
+   "name": "codeberg",
+   "base": "https://ilaaltalathum.codeberg.page/"
   }
  ],
  "sites": {
@@ -17,6 +21,10 @@
   "zad-al-taqwa": {
    "title": "زاد التقوى",
    "apex": "https://oracleapex.com/ords/r/rehlet_alettezan/zad-al-taqwa/home"
+  },
+  "zad-al-musleh": {
+   "title": "زاد المصلح",
+   "apex": "https://oracleapex.com/ords/r/rehlet_alettezan/zad-al-musleh/home"
   }
  }
 }
