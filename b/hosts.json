@@ -1,0 +1,22 @@
+{
+ "hosts": [
+  {
+   "name": "github",
+   "base": "https://ilaaltalathum.github.io/b/"
+  }
+ ],
+ "sites": {
+  "khulasat-al-ittizan": {
+   "title": "خلاصة الاتزان",
+   "apex": "https://oracleapex.com/ords/r/rehlet_alettezan/khulasat-al-ittizan/home"
+  },
+  "rehlet-alettezan": {
+   "title": "رحلة الاتزان",
+   "apex": "https://oracleapex.com/ords/r/rehlet_alettezan/rehlet-alettezan/home"
+  },
+  "zad-al-taqwa": {
+   "title": "زاد التقوى",
+   "apex": "https://oracleapex.com/ords/r/rehlet_alettezan/zad-al-taqwa/home"
+  }
+ }
+}
